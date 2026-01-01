@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #1f242d;
+}
+
+/* Navbar */
+.navbar {
+  background: #1f242d;
+}
+
+.logo{
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: capitalize;
+}
+.logo span{
+  color: #0ef;
+  margin-right: 5px;
+  
+}
+.nav-link{
+color: #fff;
+font-size: 15px;
+font-weight: 500;
+padding: 8px 10px;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #0ef !important;
+}
+
+/* Hero */
+.hero {
+  min-height: 100vh;
+  padding-top: 100px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero span,
+.about span {
+  color: #0ef;
+}
+
+.social-icons a {
+  border: 2px solid #0ef;
+  color: #0ef;
+  padding: 10px;
+  border-radius: 50%;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.social-icons a:hover {
+  background: #0ef;
+  color: #1f242d;
+}
+
+/* Neon Button */
+.neon-btn {
+  background: #0ef;
+  color: #1f242d;
+  border-radius: 30px;
+  padding: 10px 30px;
+  font-weight: bold;
+  box-shadow: 0 0 15px #0ef;
+}
+
+.neon-btn:hover {
+  box-shadow: 0 0 30px #0ef;
+}
+
+/* Hexagon Image */
+.hexagon {
+  width: 280px;
+  height: 320px;
+  background: #0ef;
+  clip-path: polygon(
+    50% 0%,
+    100% 25%,
+    100% 75%,
+    50% 100%,
+    0% 75%,
+    0% 25%
+  );
+  padding: 6px;
+  margin: auto;
+  box-shadow: 0 0 30px #0ef;
+}
+
+.hexagon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  clip-path: inherit;
+}
+
+/* About */
+.about {
+  padding: 80px 0;
+  background-color:#2a303c;
+
+}
+
+.resume {
+  padding: 80px 0;
+  background: #1f242d;
+}
+
+.resume-title {
+  color: #0ef;
+  margin-bottom: 30px;
+  font-size: 22px;
+}
+
+.resume-title i {
+  margin-right: 10px;
+}
+
+.resume-box {
+  background: #2a303c;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.resume-box h4 {
+  color: #fff;
+  font-size: 18px;
+}
+
+.resume-box span {
+  display: block;
+  color: #0ef;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.resume-box p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.resume-box:hover {
+  box-shadow: 0 0 15px #0ef;
+  transform: translateY(-5px);
+}
+
+
+
+.educ {
+  padding: 80px 0;
+  background: #1f242d;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  color: #fff;
+}
+
+.section-title span {
+  color: #0ef;
+}
+
+.educ-card {
+  background: #2a303c;
+  padding: 40px 25px;
+  border-radius: 15px;
+  text-align: center;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.educ-card i {
+  font-size: 40px;
+  color: #0ef;
+  margin-bottom: 20px;
+}
+
+.educ-card:hover,
+.educ-card.active {
+  box-shadow: 0 0 20px #0ef;
+  transform: translateY(-10px);
+}
+
+
+.portfolio {
+  padding: 80px 0;
+  background: #1f242d;
+}
+
+.project-card {
+  position: relative;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.project-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.project-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, #0ef, transparent);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.project-card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay a {
+  background: #fff;
+  color: #0ef;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+.contact {
+  padding: 80px 0;
+  background: #1f242d;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background: #2a303c;
+  border: none;
+  margin-bottom: 15px;
+  padding: 12px;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.contact-form textarea {
+  height: 150px;
+  resize: none;
+}
+
+
+
+.footer {
+  background: #2a303c;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+}
+
+.top-btn {
+  position: absolute;
+  z-index: 2;
+  right: 20px;
+  top: 10px;
+  background: #0ef;
+  padding: 10px;
+  border-radius: 5px;
+  color: #1f242d;
+}
+
+.top-btn i{
+  color: #1f242d;
+}
